@@ -127,7 +127,7 @@ zip文件结构没有限制。 但是，引用HTML文件必须是相对的，并
 
 在视频中发现此功能。
 
->[!VIDEO](https://video.tv.adobe.com/v/25926?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507642?captions=chi_hans&quality=12)
 
 [此处](https://experienceleague.adobe.com/docs/campaign-standard-learn/tutorials/overview.html?lang=zh-Hans)提供了其他Campaign Standard操作方法视频。
 
