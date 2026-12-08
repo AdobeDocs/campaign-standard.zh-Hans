@@ -6,12 +6,10 @@ title: Campaign Standard 指南
 breadcrumb-title: Campaign Standard 文档
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Adobe Campaign Standard 文档 {#using}
 
 + [Campaign Standard 文档](campaign-standard-home.md)
