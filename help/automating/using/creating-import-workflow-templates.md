@@ -98,7 +98,7 @@ ht-degree: 1%
 
 1. 配置位于先前配置的&#x200B;**[!UICONTROL Segmentation]**&#x200B;活动的第一个叫客过渡之后的&#x200B;**[!UICONTROL Update data]**&#x200B;活动。
 
-   * 选择&#x200B;**[!UICONTROL Update]**&#x200B;作为&#x200B;**[!UICONTROL Operation type]**，因为集客过渡仅包含数据库中已存在的收件人。
+   * 作为&#x200B;**[!UICONTROL Operation type]**&#x200B;的Select **[!UICONTROL Update]**，因为集客过渡仅包含数据库中已存在的收件人。
    * 在&#x200B;**[!UICONTROL Identification]**&#x200B;选项卡中，选择&#x200B;**[!UICONTROL Using reconciliation criteria]**&#x200B;并定义&#x200B;**[!UICONTROL Dimension to update]** — 在此例中是配置文件 — 与&#x200B;**[!UICONTROL Reconciliation]**&#x200B;活动中创建的链接之间的键。 在此示例中，使用了&#x200B;**CRM ID**&#x200B;自定义字段。
 
      ![](assets/import_template_example6.png)
@@ -124,7 +124,7 @@ ht-degree: 1%
 
 1. 配置位于之前配置的&#x200B;**[!UICONTROL Deduplication]**&#x200B;活动之后的&#x200B;**[!UICONTROL Update data]**&#x200B;活动。
 
-   * 选择&#x200B;**[!UICONTROL Insert only]**&#x200B;作为&#x200B;**[!UICONTROL Operation type]**，因为集客过渡仅包含数据库中不存在的配置文件。
+   * 作为&#x200B;**[!UICONTROL Operation type]**&#x200B;的Select **[!UICONTROL Insert only]**，因为集客过渡仅包含数据库中不存在的用户档案。
    * 在&#x200B;**[!UICONTROL Identification]**&#x200B;选项卡中，选择&#x200B;**[!UICONTROL Using reconciliation criteria]**&#x200B;并定义&#x200B;**[!UICONTROL Dimension to update]** — 在此例中是配置文件 — 与&#x200B;**[!UICONTROL Reconciliation]**&#x200B;活动中创建的链接之间的键。 在此示例中，使用了&#x200B;**CRM ID**&#x200B;自定义字段。
 
      ![](assets/import_template_example6.png)
